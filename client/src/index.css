@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    color-scheme: light;
+  }
+  html.dark {
+    color-scheme: dark;
+  }
+  *:focus-visible {
+    @apply outline-2 outline-offset-2 outline-forest-600 dark:outline-forest-400;
+  }
+}
+

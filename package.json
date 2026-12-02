@@ -1,0 +1,21 @@
+{
+  "name": "ecobuy-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "EcoBuy – Sustainable E-commerce Platform monorepo",
+  "scripts": {
+    "dev": "concurrently -n \"SERVER,CLIENT\" -c \"green,cyan\" \"npm --prefix server run dev\" \"npm --prefix client run dev\"",
+    "seed": "npm --prefix server run seed",
+    "test": "npm --prefix server test",
+    "build": "npm --prefix client run build",
+    "lint": "eslint \"server/src/**/*.js\" \"client/src/**/*.{js,jsx}\"",
+    "format": "prettier --write \"server/src/**/*.js\" \"client/src/**/*.{js,jsx,css}\"",
+    "install:all": "npm install && npm --prefix server install && npm --prefix client install"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2",
+    "eslint": "^9.18.0",
+    "prettier": "^3.4.2"
+  }
+}
+
